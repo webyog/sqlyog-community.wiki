@@ -8,6 +8,7 @@
 
 [SQLyog Job Agent (SJA) for Linux - 12.4.2 (32 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+12.4.2/sja1242.i386.tar.gz)   
 
+  
 
 ##SQLyog 12.4.1
 
