@@ -1,4 +1,4 @@
-##SQLyog 12.4.2
+SQLyog 12.4.2
 
 [SQLyog Community Edition - 12.4.2 (64-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+12.4.2/SQLyog-12.4.2-0.x64Community.exe) 
 
