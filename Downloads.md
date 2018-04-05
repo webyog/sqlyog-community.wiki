@@ -1,8 +1,8 @@
 ## SQLyog 13.0.0
 
-[SQLyog Community Edition - 13.0.0 (64-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.0.0/SQLyog-13.0.0-0.x64Community.exe) 
+[SQLyog Community Edition - 13.0.0 (64-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.0/SQLyog-13.0.0-0.x64Community.exe) 
 
-[SQLyog Community Edition - 13.0.0 (32-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.0.0/SQLyog-13.0.0-0.x86Community.exe)
+[SQLyog Community Edition - 13.0.0 (32-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.0/SQLyog-13.0.0-0.x86Community.exe)
 
 
 ## SQLyog 12.5.1
