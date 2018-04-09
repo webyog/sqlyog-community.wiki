@@ -4,6 +4,10 @@
 
 [SQLyog Community Edition - 13.0.0 (32-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.0/SQLyog-13.0.0-0.x86Community.exe)
 
+[SQLyog Job Agent (SJA) for Linux - 13.0.0 (64 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.0/sja1300.x86_64.tar.gz)
+
+[SQLyog Job Agent (SJA) for Linux - 13.0.0 (32 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.0/sja1300.i386.tar.gz) 
+
 
 ## SQLyog 12.5.1
 
