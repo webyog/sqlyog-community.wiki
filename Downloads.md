@@ -1,3 +1,14 @@
+## SQLyog 13.1.3
+
+[SQLyog Community Edition - 13.1.3 (64-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.1.3/SQLyog-13.1.3-0.x64Community.exe) 
+
+[SQLyog Community Edition - 13.1.3 (32-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.1.3/SQLyog-13.1.3-0.x86Community.exe)
+
+[SQLyog Job Agent (SJA) for Linux - 13.1.3 (64 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.1.3/sja1313.x86_64.tar.gz)
+
+[SQLyog Job Agent (SJA) for Linux - 13.1.3 (32 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.1.3/sja1313.i386.tar.gz)
+
+
 ## SQLyog 13.1.2
 
 [SQLyog Community Edition - 13.1.2 (64-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.1.2/SQLyog-13.1.2-0.x64Community.exe) 
@@ -345,5 +356,3 @@
 [SQLyog Job Agent (SJA) for Linux - 12.09 (64 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+12.09/sja1209.x86_64.tar.gz)
 
 [SQLyog Job Agent (SJA) for Linux - 12.09 (32 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+12.09/sja1209.i386.tar.gz) 
-
-
