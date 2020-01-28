@@ -1,1 +1,1 @@
-###SQLyog Community edition.sssssssssss
+###SQLyog Community edition.
