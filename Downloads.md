@@ -1,6 +1,6 @@
 ## SQLyog 13.1.8
 
-[SQLyog Community Edition - 13.1.8 (64-Bit)](https://linkify.me/9pwSjT6) 
+[SQLyog Community Edition - 13.1.8 (64-Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.1.8/SQLyog-13.1.8-0.x64Community.exe) 
 
 [SQLyog Job Agent (SJA) for Linux - 13.1.8 (64 Bit)](https://s3.amazonaws.com/SQLyog_Community/SQLyog+13.1.8/sja1318.x86_64.tar.gz)
 
