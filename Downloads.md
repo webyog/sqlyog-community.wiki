@@ -115,7 +115,7 @@
 
 [SQLyog Community Edition - 13.1.0 (32-Bit)](https://webyog.com/product/?utm_source=Github&utm_medium=Referral&utm_content=combinationTrialForm&utm_campaign=Github_Comb_trail)
 
-[SQLyog Job Agent (SJA) for Linux - 13.1.0 (64 Bit)][(https://webyog.com/product/?utm_source=Github&utm_medium=Referral&utm_content=combinationTrialForm&utm_campaign=Github_Comb_trailsqlyog/trial/?utm_source=github&utm_medium=referral&utm_campaign=sqlyog_trial](https://webyog.com/product/?utm_source=Github&utm_medium=Referral&utm_content=combinationTrialForm&utm_campaign=Github_Comb_trail))
+[SQLyog Job Agent (SJA) for Linux - 13.1.0 (64 Bit)][(https://webyog.com/product/?utm_source=Github&utm_medium=Referral&utm_content=combinationTrialForm&utm_campaign=Github_Comb_trailsqlyog/trial/?utm_source=github&utm_medium=referral&utm_campaign=sqlyog_trial])
 
 [SQLyog Job Agent (SJA) for Linux - 13.1.0 (32 Bit)](https://webyog.com/product/?utm_source=Github&utm_medium=Referral&utm_content=combinationTrialForm&utm_campaign=Github_Comb_trail) 
 
