@@ -18,6 +18,6 @@
 
 ## Real-Time Query Insights and Server Monitoring
 
-[Checkout our website](https://webyog.com/)
+[Check out our website](https://webyog.com/)
 
 
